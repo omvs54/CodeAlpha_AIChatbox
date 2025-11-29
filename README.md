@@ -1,4 +1,4 @@
-## 🧠 CodeAlpha Task 4: Cloud Chatbot System
+## 🧠Cloud Chatbot System
 
 ## 🚀 Project Overview
 This web application is an intelligent chatbot designed to answer cloud computing queries using semantic search. Built with Flask and MySQL, it supports dynamic Q&A, learning new responses, and delivering answers through a responsive Tailwind-styled interface. Fully deployable on Render and Docker-ready for scalability.
@@ -35,6 +35,13 @@ pip install -r requirements.txt
 python app.py
 ```
 ## Visit: http://127.0.0.1:5000/
+
+## Live Demo
+
+https://github.com/user-attachments/assets/40768445-b9ee-440e-a147-8f962bbe7dae
+
+
+
 
 ## 🔗 API Endpoints
 - POST /chat → { "message": "your question" }
